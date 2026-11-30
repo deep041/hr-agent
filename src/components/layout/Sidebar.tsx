@@ -46,7 +46,7 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
             </div>
             <div>
               <h1 className="text-lg font-bold tracking-tight text-slate-900">
-                HireMind<span className="text-blue-600"> AI</span>
+                HR Agent
               </h1>
               <p className="text-[10px] font-medium uppercase tracking-[2px] text-slate-400">
                 Intelligent HR

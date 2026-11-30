@@ -58,7 +58,7 @@ export default function Login() {
             <BriefcaseBusiness size={22} />
           </div>
           <span className="text-2xl font-bold tracking-tight">
-            HireMind
+            HR Agent
           </span>
         </div>
 
@@ -98,7 +98,7 @@ export default function Login() {
         </div>
 
         <p className="relative z-10 text-sm text-slate-500">
-          © {new Date().getFullYear()} HireMind. All rights reserved.
+          © {new Date().getFullYear()} HR Agent. All rights reserved.
         </p>
       </div>
 
@@ -110,7 +110,7 @@ export default function Login() {
               <BriefcaseBusiness size={22} />
             </div>
             <span className="text-2xl font-bold text-slate-900">
-              HireMind
+              HR Agent
             </span>
           </div>
 

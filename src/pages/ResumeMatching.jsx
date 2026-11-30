@@ -1141,7 +1141,7 @@ export default function ResumeMatching() {
                 </div>
 
                 <p className="mt-2 text-sm leading-6 text-slate-600">
-                  HireMind checks the actual file content. Uploading the
+                  HR Agent checks the actual file content. Uploading the
                   same resume again for the same job reuses its previous
                   analysis instead of spending another AI request.
                 </p>
@@ -1459,7 +1459,7 @@ export default function ResumeMatching() {
         )}
 
         <div className="text-center text-xs text-slate-400">
-          HireMind AI · Resume analysis is decision support, not a substitute
+          HR Agent · Resume analysis is decision support, not a substitute
           for human hiring review.
         </div>
       </div>
